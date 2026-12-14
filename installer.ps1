@@ -107,7 +107,7 @@ function Test-Administrator {
 # set (optional, for tests and packaging - nothing requires them). The seams
 # are ignored when elevated unless -AllowSeam is passed.
 
-$script:InstallerVersion = '2.0.2'
+$script:InstallerVersion = '2.0.3'
 if ((-not [string]::IsNullOrWhiteSpace($env:SEDG_INSTALL_PATH)) -and ($AllowSeam -or (-not (Test-Administrator)))) {
     Write-Warning 'SEDG_INSTALL_PATH test seam is active; install layout leaves the default.'
     $script:InstallPath = $env:SEDG_INSTALL_PATH
@@ -779,9 +779,9 @@ function Get-EmbeddedManifest {
         components = [pscustomobject]@{
             dnsproxy = [pscustomobject]@{
                 repository = 'AdguardTeam/dnsproxy'
-                tag = 'v0.86.0'
-                asset = 'dnsproxy-windows-amd64-v0.86.0.zip'
-                sha256 = 'dedc186ddd4b96bf92474f91d972f67da0824e0141d09e3102fd96db9f8a0dbc'
+                tag = 'v0.87.1'
+                asset = 'dnsproxy-windows-amd64-v0.87.1.zip'
+                sha256 = '6d4e1b18be48e5b7799d73c4f9fab024c2821987b3a56f2663e0dd3a496d8478'
             }
             zapret = [pscustomobject]@{
                 repository = 'bol-van/zapret'
